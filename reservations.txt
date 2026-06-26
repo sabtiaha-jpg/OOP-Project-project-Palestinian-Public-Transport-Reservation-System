@@ -1,0 +1,5 @@
+0,0,Zaina,Asad,123543453,Hebron,Ramallah
+0,1,Hala,Asad,123009090,Hebron,Ramallah
+1,4,Qusai,Asad,189745322,Jenin,Ramallah
+2,0,Qusai,Asadd,123343234,Jerusalem,Ramallah
+2,1,Mohamad,Nimer,898787883,Jerusalem,Ramallah
